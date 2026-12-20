@@ -1,0 +1,5 @@
+cohort,days,effective_median,effective_p10,peak_median_pct,peak_p90_pct,switch_median_pct
+A_early,1461,4.61,4.21,28.25,35.94,2.87
+A,1195,4.56,4.21,28.52,34.35,2.47
+B,1195,4.40,4.17,32.54,36.51,2.55
+C,1195,4.37,3.97,31.95,37.55,3.17

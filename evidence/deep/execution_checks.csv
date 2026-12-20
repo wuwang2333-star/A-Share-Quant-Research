@@ -1,0 +1,4 @@
+period,days,logged_over_cap,target_over_cap,max_target_minus_log_pp,max_above_cap_pp,two_sided_days,buy_filled_sell_short_days
+all,2656,0,11,0.84,0.55,1270,831
+early,1461,0,10,0.77,0.55,922,669
+later,1195,0,1,0.84,0.13,348,162

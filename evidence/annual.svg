@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1124 484" width="1124" height="484" role="img" aria-labelledby="title desc">
+<title id="title">年度回报对比</title>
+<desc id="desc">同一坐标轴比较阶段十二模拟净收益与沪深 300 全收益。最后一年为截至标注日期的区间收益。</desc>
+<rect width="1124" height="484" fill="#f7f9fc" rx="14"/>
+<g font-family="Arial, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<text x="32" y="48" fill="#112e49" font-size="26" font-weight="700" text-anchor="start">年度回报</text>
+<rect x="200" y="32" width="16" height="16" fill="#08776c" rx="3"/>
+<text x="225" y="46" fill="#41536b" font-size="18" font-weight="400" text-anchor="start">阶段十二</text>
+<rect x="344" y="32" width="16" height="16" fill="#8298b4" rx="3"/>
+<text x="369" y="46" fill="#41536b" font-size="18" font-weight="400" text-anchor="start">沪深 300 全收益</text>
+<text x="1092" y="46" fill="#41536b" font-size="17" font-weight="400" text-anchor="end">* 截至 2026-12-09</text>
+<rect x="1006" y="76" width="88" height="390" fill="#e8eef6" rx="7"/>
+<path d="M84 414.0 H1096" stroke="#dbe3ec" stroke-width="1"/>
+<text x="71" y="419.0" fill="#41536b" font-size="16" font-weight="400" text-anchor="end">-25%</text>
+<path d="M84 350.8 H1096" stroke="#6b7e94" stroke-width="1.5"/>
+<text x="71" y="355.8" fill="#41536b" font-size="16" font-weight="400" text-anchor="end">0%</text>
+<path d="M84 287.6 H1096" stroke="#dbe3ec" stroke-width="1"/>
+<text x="71" y="292.6" fill="#41536b" font-size="16" font-weight="400" text-anchor="end">25%</text>
+<path d="M84 224.4 H1096" stroke="#dbe3ec" stroke-width="1"/>
+<text x="71" y="229.4" fill="#41536b" font-size="16" font-weight="400" text-anchor="end">50%</text>
+<path d="M84 161.2 H1096" stroke="#dbe3ec" stroke-width="1"/>
+<text x="71" y="166.2" fill="#41536b" font-size="16" font-weight="400" text-anchor="end">75%</text>
+<path d="M84 98.0 H1096" stroke="#dbe3ec" stroke-width="1"/>
+<text x="71" y="103.0" fill="#41536b" font-size="16" font-weight="400" text-anchor="end">100%</text>
+<text x="130" y="450" fill="#41536b" font-size="17" font-weight="600" text-anchor="middle">2016</text>
+<rect x="105" y="337.28" width="22" height="13.52" fill="#08776c"><title>2016 · 阶段十二 5.35%</title></rect>
+<rect x="133" y="350.8" width="22" height="23.41" fill="#8298b4"><title>2016 · 沪深 300 全收益 -9.26%</title></rect>
+<text x="122" y="327.28" fill="#065f57" font-size="16" font-weight="700" text-anchor="middle">5.35%</text>
+<text x="222" y="450" fill="#41536b" font-size="17" font-weight="600" text-anchor="middle">2017</text>
+<rect x="197" y="255.72" width="22" height="95.08" fill="#08776c"><title>2017 · 阶段十二 37.61%</title></rect>
+<rect x="225" y="289.5" width="22" height="61.30" fill="#8298b4"><title>2017 · 沪深 300 全收益 24.25%</title></rect>
+<text x="214" y="245.72" fill="#065f57" font-size="16" font-weight="700" text-anchor="middle">37.61%</text>
+<text x="314" y="450" fill="#41536b" font-size="17" font-weight="600" text-anchor="middle">2018</text>
+<rect x="289" y="343.09" width="22" height="7.71" fill="#08776c"><title>2018 · 阶段十二 3.05%</title></rect>
+<rect x="317" y="350.8" width="22" height="59.76" fill="#8298b4"><title>2018 · 沪深 300 全收益 -23.64%</title></rect>
+<text x="306" y="333.09" fill="#065f57" font-size="16" font-weight="700" text-anchor="middle">3.05%</text>
+<text x="406" y="450" fill="#41536b" font-size="17" font-weight="600" text-anchor="middle">2019</text>
+<rect x="381" y="222.68" width="22" height="128.12" fill="#08776c"><title>2019 · 阶段十二 50.68%</title></rect>
+<rect x="409" y="251.73" width="22" height="99.07" fill="#8298b4"><title>2019 · 沪深 300 全收益 39.19%</title></rect>
+<text x="398" y="212.68" fill="#065f57" font-size="16" font-weight="700" text-anchor="middle">50.68%</text>
+<text x="498" y="450" fill="#41536b" font-size="17" font-weight="600" text-anchor="middle">2020</text>
+<rect x="473" y="222.35" width="22" height="128.45" fill="#08776c"><title>2020 · 阶段十二 50.81%</title></rect>
+<rect x="501" y="275.24" width="22" height="75.56" fill="#8298b4"><title>2020 · 沪深 300 全收益 29.89%</title></rect>
+<text x="490" y="212.35" fill="#065f57" font-size="16" font-weight="700" text-anchor="middle">50.81%</text>
+<text x="590" y="450" fill="#41536b" font-size="17" font-weight="600" text-anchor="middle">2021</text>
+<rect x="565" y="305.95" width="22" height="44.85" fill="#08776c"><title>2021 · 阶段十二 17.74%</title></rect>
+<rect x="593" y="350.8" width="22" height="8.90" fill="#8298b4"><title>2021 · 沪深 300 全收益 -3.52%</title></rect>
+<text x="582" y="295.95" fill="#065f57" font-size="16" font-weight="700" text-anchor="middle">17.74%</text>
+<text x="682" y="450" fill="#41536b" font-size="17" font-weight="600" text-anchor="middle">2022</text>
+<rect x="657" y="314.52" width="22" height="36.28" fill="#08776c"><title>2022 · 阶段十二 14.35%</title></rect>
+<rect x="685" y="350.8" width="22" height="50.16" fill="#8298b4"><title>2022 · 沪深 300 全收益 -19.84%</title></rect>
+<text x="674" y="304.52" fill="#065f57" font-size="16" font-weight="700" text-anchor="middle">14.35%</text>
+<text x="774" y="450" fill="#41536b" font-size="17" font-weight="600" text-anchor="middle">2023</text>
+<rect x="749" y="337.98" width="22" height="12.82" fill="#08776c"><title>2023 · 阶段十二 5.07%</title></rect>
+<rect x="777" y="350.8" width="22" height="23.11" fill="#8298b4"><title>2023 · 沪深 300 全收益 -9.14%</title></rect>
+<text x="766" y="327.98" fill="#065f57" font-size="16" font-weight="700" text-anchor="middle">5.07%</text>
+<text x="866" y="450" fill="#41536b" font-size="17" font-weight="600" text-anchor="middle">2024</text>
+<rect x="841" y="300.42" width="22" height="50.38" fill="#08776c"><title>2024 · 阶段十二 19.93%</title></rect>
+<rect x="869" y="304.69" width="22" height="46.11" fill="#8298b4"><title>2024 · 沪深 300 全收益 18.24%</title></rect>
+<text x="858" y="290.42" fill="#065f57" font-size="16" font-weight="700" text-anchor="middle">19.93%</text>
+<text x="958" y="450" fill="#41536b" font-size="17" font-weight="600" text-anchor="middle">2025</text>
+<rect x="933" y="112.71" width="22" height="238.09" fill="#08776c"><title>2025 · 阶段十二 94.18%</title></rect>
+<rect x="961" y="297.76" width="22" height="53.04" fill="#8298b4"><title>2025 · 沪深 300 全收益 20.98%</title></rect>
+<text x="950" y="102.71" fill="#065f57" font-size="16" font-weight="700" text-anchor="middle">94.18%</text>
+<text x="1050" y="450" fill="#41536b" font-size="17" font-weight="600" text-anchor="middle">2026*</text>
+<rect x="1025" y="344.58" width="22" height="6.22" fill="#08776c"><title>2026 · 阶段十二 2.46%</title></rect>
+<rect x="1053" y="350.8" width="22" height="29.86" fill="#8298b4"><title>2026 · 沪深 300 全收益 -11.81%</title></rect>
+<text x="1042" y="334.58" fill="#065f57" font-size="16" font-weight="700" text-anchor="middle">2.46%</text>
+</g>
+</svg>

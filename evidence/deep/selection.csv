@@ -1,0 +1,5 @@
+period,count,cagr_min_pct,cagr_median_pct,cagr_max_pct,dd_min_pct,dd_median_pct,dd_max_pct,sharpe_min,sharpe_median,sharpe_max
+dev_all,64,13.03,19.93,22.54,10.05,15.03,17.19,1.10,1.20,1.31
+dev_finalists,5,19.87,21.97,22.54,15.88,16.50,16.78,1.19,1.21,1.23
+validation,5,45.37,54.77,55.15,11.43,11.66,11.70,2.07,2.12,2.16
+combined,5,24.58,27.91,28.45,20.83,21.11,21.31,1.38,1.42,1.43
